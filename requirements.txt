@@ -1,11 +1,13 @@
-
-numpy
+numpy==2.1.3
 pandas
 scikit-learn
 matplotlib
 seaborn
 tensorflow==2.20.0
+keras==3.16.0
+h5py==3.14.0
 joblib
 streamlit
 plotly
 jupyter
+
